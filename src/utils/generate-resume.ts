@@ -207,7 +207,7 @@ export function downloadResume(): void {
 
   // === EDUCATION ===
   drawSectionHeader("Educational Background");
-  drawRoleLine(resumeData.education.institution, resumeData.education.period);
+  drawRoleLine(resumeData.education.institution, "");
   doc.setFont("helvetica", "normal");
   doc.setFontSize(FONT_BODY);
   doc.text(

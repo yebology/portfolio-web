@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const lines = [
   { prefix: "$", command: "echo $ROLE", delay: 0.4 },
-  { prefix: "→", command: "Backend & AI/ML engineer", delay: 0.55 },
+  { prefix: "→", command: "Backend & AI engineer", delay: 0.55 },
   { prefix: "", command: "", delay: 0.65 },
   { prefix: "$", command: "echo $SHIPPING_TO", delay: 0.75 },
   { prefix: "→", command: "🇲🇾 MY · 🇸🇬 SG · 🇺🇸 US · 🇮🇩 ID", delay: 0.9 },

@@ -6,7 +6,6 @@ export const navList = [
   { title: "Skills", sectionId: "skills" },
   { title: "Achievements", sectionId: "achievement" },
   { title: "Certifications", sectionId: "certification" },
-  { title: "Projects", sectionId: "project" },
 ];
 
 export const socialMedia = [
@@ -51,8 +50,9 @@ export const experienceList = [
     country: "Malaysia",
     period: "Apr 2026 - Present",
     jobdesc: [
-      "Built AI-powered internal tools on AWS — document generation and a company knowledge chatbot using the WikiLLM method for internal teams.",
-      "Developed AI-driven mobile testing tools for Android and iOS using Kiro CLI — automating test generation and execution across axrail's product suite.",
+      "Built an AI document generation system on AWS Bedrock, now adopted across 3 internal divisions, eliminating manual SOW creation from scratch.",
+      "Built a project knowledge chatbot using the WikiLLM method on AWS Bedrock. Lets newcomers onboard by asking questions instead of digging through docs.",
+      "Developed an AI-driven mobile test automation tool for Android and iOS using Kiro CLI. Auto-generates and runs test cases per session, no manual test scripts needed.",
     ],
     skills: ["Python", "Amazon Web Services (AWS)", "Amazon Bedrock", "WikiLLM Method"],
   },
@@ -64,7 +64,7 @@ export const experienceList = [
     country: "Singapore",
     period: "Mar 2026 - Present",
     jobdesc: [
-      "Built 4 automated trading bots with distinct strategies (Bollinger Bands, candlestick, support/resistance, combined) — each with control APIs and full trade history persistence.",
+      "Engineered 4 production trading bots (candlestick patterns, combined signals, Bollinger Bands, support/resistance), each with REST control APIs and full trade history persistence for analytics.",
     ],
     skills: ["FastAPI", "Django", "MariaDB"],
   },
@@ -76,8 +76,8 @@ export const experienceList = [
     country: "USA",
     period: "Dec 2025 - Present",
     jobdesc: [
-      "Built an AI-assisted IoT management platform — real-time monitoring, multi-tenant RBAC, and prompt-based dashboard generation.",
-      "Shipped CI/CD pipeline enabling zero-downtime auto-deploys on every push to production.",
+      "Built an AI-assisted IoT management platform with real-time monitoring, multi-tenant RBAC, and prompt-based dashboard generation.",
+      "Shipped a GitHub Actions CI/CD pipeline that auto-deploys to VPS on every push to main, eliminating all manual deployment steps and reducing release friction to zero for the engineering team.",
     ],
     skills: [
       "Next.js (TypeScript)",
@@ -98,9 +98,9 @@ export const experienceList = [
     country: "Malaysia",
     period: "Jan 2026 - Apr 2026",
     jobdesc: [
-      "Deployed serverless applications across 10+ AWS services using CloudFormation for infrastructure-as-code.",
-      "Ran performance testing (smoke, load, stress, volume) — validated 87% latency reduction and 68% throughput increase after optimizations.",
-      "Automated 180+ test scenarios with AI-assisted testing — expanding coverage across axrail's core APIs.",
+      "Architected and deployed serverless applications across 10+ AWS services using CloudFormation, fully automating infrastructure provisioning with zero manual setup.",
+      "Executed full performance test suite (smoke, load, stress, volume) using k6, identifying bottlenecks and documenting baseline metrics that informed backend optimization.",
+      "Automated 180+ test scenarios with AI-assisted testing, expanding coverage across axrail's core APIs without proportional manual effort.",
     ],
     skills: ["Python", "Amazon Web Services (AWS)", "DVA-C02"],
   },
@@ -112,7 +112,7 @@ export const experienceList = [
     country: "Indonesia",
     period: "Dec 2025 - Apr 2026",
     jobdesc: [
-      "Delivered a PWA replacing paper-based workflows at one of East Java's largest golf courses — used daily by foremen and supervisors for field reporting.",
+      "Delivered a PWA replacing paper-based workflows at one of East Java's largest golf courses, used daily by foremen and supervisors for field reporting.",
     ],
     skills: [
       "Next.js (TypeScript)",
@@ -133,7 +133,7 @@ export const experienceList = [
     country: "Indonesia",
     period: "Dec 2025 - Mar 2026",
     jobdesc: [
-      "Built a containerized backend for a supermarket POS — auth, attendance tracking, and transaction processing serving daily store operations.",
+      "Built a containerized backend for a supermarket POS handling auth, attendance tracking, and transaction processing for daily store operations.",
     ],
     skills: ["Golang (Fiber)", "GORM", "PostgreSQL", "Docker"],
   },
@@ -145,8 +145,8 @@ export const experienceList = [
     country: "Indonesia",
     period: "Mar 2025 - Dec 2025",
     jobdesc: [
-      "Led a 5-person team building a physiotherapy adherence app — managed sprint backlog and cross-functional coordination.",
-      "Owned the backend end-to-end: REST APIs, schema design, business logic, and deployment.",
+      "Led a 5-person cross-functional team to deliver a physiotherapy adherence app in 3 months, managing sprint backlog, resolving blockers, and coordinating design-to-deployment.",
+      "Owned the entire backend solo: REST API design, PostgreSQL schema, business logic, and deployment.",
     ],
     skills: [
       "Golang (Fiber)",
@@ -452,7 +452,7 @@ export const skillsList = [
   {
     category: "AI/ML",
     items: [
-      { name: "Amazon Bedrock", logo: "/bedrock.png", logoLight: "/bedrock-light.png" },
+      { name: "LLM Integration", logo: "https://api.iconify.design/carbon:machine-learning.svg?color=%23a78bfa", logoLight: "https://api.iconify.design/carbon:machine-learning.svg?color=%237c3aed" },
       { name: "WikiLLM Method", logo: "/wikillm.svg" },
     ],
   },
@@ -471,14 +471,6 @@ export const skillsList = [
       { name: "PostgreSQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" },
       { name: "DynamoDB", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dynamodb/dynamodb-original.svg" },
       { name: "MariaDB", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" },
-    ],
-  },
-  {
-    category: "Testing",
-    items: [
-      { name: "Kiro CLI", logo: "/kiro.ico" },
-      { name: "Appium", logo: "/appium.svg" },
-      { name: "AI-Assisted Testing", logo: "/ai-testing.svg" },
     ],
   },
   {

@@ -1,7 +1,6 @@
 import { ThemeProvider, useTheme } from "./context/ThemeContext";
 import { Navbar } from "./components/fixed/Navbar";
 import { Footer } from "./components/fixed/Footer";
-import { FloatingNavbar } from "./components/fixed/FloatingNavbar";
 import { GradientBackground } from "./components/ui/gradient-bg";
 import { Home } from "./views/Home";
 import { Experience } from "./views/Experience";
@@ -63,6 +62,7 @@ function AppContent() {
           <Certification />
         </section>
 
+        {/* Projects section hidden — re-enable when non-Web3 projects are ready
         <div className="mx-6 md:mx-16 lg:mx-24">
           <div className={`h-px ${isDarkTheme ? "bg-gradient-to-r from-transparent via-white/[0.06] to-transparent" : "bg-gradient-to-r from-transparent via-black/[0.06] to-transparent"}`} />
         </div>
@@ -70,9 +70,9 @@ function AppContent() {
         <section id="project" className="py-8 md:py-12">
           <Project />
         </section>
+        */}
       </main>
 
-      <FloatingNavbar />
       <Footer />
     </div>
   );

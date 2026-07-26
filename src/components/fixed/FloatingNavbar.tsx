@@ -12,12 +12,12 @@ import { useTheme } from "@/context/ThemeContext";
 import { motion } from "framer-motion";
 
 const icons: Record<string, React.ReactNode> = {
-  home: <IconHome size={18} />,
-  experience: <IconBriefcase size={18} />,
-  skills: <IconStack2 size={18} />,
-  achievement: <IconTrophy size={18} />,
-  certification: <IconCertificate size={18} />,
-  project: <IconCode size={18} />,
+  home: <IconHome size={16} />,
+  experience: <IconBriefcase size={16} />,
+  skills: <IconStack2 size={16} />,
+  achievement: <IconTrophy size={16} />,
+  certification: <IconCertificate size={16} />,
+  project: <IconCode size={16} />,
 };
 
 export const FloatingNavbar: React.FC = () => {
@@ -48,20 +48,20 @@ export const FloatingNavbar: React.FC = () => {
 
   return (
     <nav
-      className={`fixed bottom-4 left-4 right-4 z-50 md:hidden rounded-2xl border ${
+      className={`fixed bottom-4 left-2 right-2 z-50 md:hidden rounded-2xl border ${
         isDarkTheme
           ? "bg-black/80 backdrop-blur-2xl border-white/[0.06]"
           : "bg-white/80 backdrop-blur-2xl border-black/[0.06]"
       }`}
     >
-      <div className="flex justify-around items-center py-3">
+      <div className="flex justify-around items-center py-2.5">
         {navList.map((item) => {
           const isActive = activeSection === item.sectionId;
           return (
             <button
               key={item.sectionId}
               onClick={() => scrollTo(item.sectionId)}
-              className="relative flex flex-col items-center gap-0.5 px-3 py-1"
+              className="relative flex flex-col items-center gap-0.5 px-1.5 py-1 min-w-0"
             >
               {isActive && (
                 <motion.div
@@ -82,7 +82,7 @@ export const FloatingNavbar: React.FC = () => {
                 {icons[item.sectionId]}
               </span>
               <span
-                className={`relative z-10 text-[9px] font-medium ${
+                className={`relative z-10 text-[8px] font-medium truncate max-w-[48px] ${
                   isActive
                     ? "text-violet-400"
                     : isDarkTheme

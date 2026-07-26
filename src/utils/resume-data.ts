@@ -16,7 +16,7 @@ export const resumeData = {
   },
 
   summary:
-    "Backend & AI/ML Engineer building AI-powered production systems on AWS. Shipped backend services, intelligent chatbots, and automated testing pipelines for companies across 4 countries (Indonesia, Malaysia, Singapore, USA). AWS Certified Developer – Associate (DVA-C02).",
+    "Backend & AI Engineer specializing in Golang, Python, and AWS, building AI-powered internal tools, automated testing pipelines, and scalable backend systems for companies across 4 countries. AWS Certified Developer – Associate (DVA-C02).",
 
   experiences: experienceList.map((exp) => ({
     role: exp.role,
@@ -51,7 +51,6 @@ export const resumeData = {
 
   education: {
     institution: "Universitas Ciputra Surabaya",
-    period: "Sept 2022 - Oct 2026",
     degree: "Computer Science",
     gpa: "3.80/4.00",
   },
