@@ -7,7 +7,7 @@ import { Experience } from "./views/Experience";
 import { Skills } from "./views/Skills";
 import { Achievement } from "./views/Achievement";
 import { Certification } from "./views/Certification";
-import { Project } from "./views/Project";
+// import { Project } from "./views/Project";
 
 function AppContent() {
   const { isDarkTheme } = useTheme();
