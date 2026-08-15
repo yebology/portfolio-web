@@ -1,29 +1,10 @@
 import React from "react";
 import { experienceList } from "@/utils/list";
+import { groupAndSortExperience, type GroupedExperience } from "@/utils/sort-experience";
 import { useTheme } from "@/context/ThemeContext";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { motion } from "framer-motion";
 import { Building2, MapPin } from "lucide-react";
-
-interface GroupedExperience {
-  company: string;
-  country: string;
-  roles: (typeof experienceList)[number][];
-}
-
-const groupByCompany = (list: typeof experienceList): GroupedExperience[] => {
-  const map = new Map<string, GroupedExperience>();
-
-  for (const exp of list) {
-    const key = exp.company;
-    if (!map.has(key)) {
-      map.set(key, { company: exp.company, country: exp.country, roles: [] });
-    }
-    map.get(key)!.roles.push(exp);
-  }
-
-  return Array.from(map.values());
-};
 
 const typeColors: Record<string, { dark: string; light: string }> = {
   Contract: {
@@ -199,7 +180,7 @@ const CompanyGroup: React.FC<{
 };
 
 export const Experience: React.FC = () => {
-  const grouped = groupByCompany(experienceList);
+  const grouped = groupAndSortExperience(experienceList);
 
   return (
     <div className="px-6 md:px-16 lg:px-24">

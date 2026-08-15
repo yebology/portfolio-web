@@ -1,4 +1,5 @@
 import { experienceList, skillsList } from "./list";
+import { groupAndSortExperience } from "./sort-experience";
 
 /**
  * Resume data for PDF generation.
@@ -18,14 +19,7 @@ export const resumeData = {
   summary:
     "AI Backend Engineer specializing in Golang, Python, and AWS, building AI-powered internal tools, automated testing pipelines, and scalable backend systems for companies across 4 countries. AWS Certified Developer – Associate (DVA-C02).",
 
-  experiences: experienceList.map((exp) => ({
-    role: exp.role,
-    company: exp.company,
-    country: exp.country,
-    type: exp.type,
-    period: exp.period,
-    jobdesc: exp.jobdesc,
-  })),
+  experienceGroups: groupAndSortExperience(experienceList),
 
   certification: {
     name: "AWS Certified Developer – Associate (DVA-C02)",

@@ -127,18 +127,35 @@ export function downloadResume(): void {
 
   // === EXPERIENCES ===
   drawSectionHeader("Experiences");
-  for (let i = 0; i < resumeData.experiences.length; i++) {
-    const exp = resumeData.experiences[i];
-    if (exp.jobdesc.length === 0) continue;
+  for (let i = 0; i < resumeData.experienceGroups.length; i++) {
+    const group = resumeData.experienceGroups[i];
+    const rolesWithContent = group.roles.filter((role) => role.jobdesc.length > 0);
+    if (rolesWithContent.length === 0) continue;
 
-    drawRoleLine(exp.company, exp.period);
-    drawSubLine(`${exp.role} - ${exp.country} | ${exp.type}`);
+    ensureSpace(8);
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(FONT_ENTRY_TITLE);
+    doc.text(group.company, MARGIN_LEFT, y);
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(FONT_BODY);
+    doc.text(group.country, PAGE_WIDTH - MARGIN_RIGHT, y, { align: "right" });
+    y += LINE_HEIGHT_BODY + 1.5;
 
-    for (const bullet of exp.jobdesc) {
-      drawBullet(bullet);
+    for (let j = 0; j < rolesWithContent.length; j++) {
+      const role = rolesWithContent[j];
+      drawRoleLine(role.role, role.period);
+      drawSubLine(role.type);
+
+      for (const bullet of role.jobdesc) {
+        drawBullet(bullet);
+      }
+
+      if (j < rolesWithContent.length - 1) {
+        y += 1.5;
+      }
     }
 
-    if (i < resumeData.experiences.length - 1) {
+    if (i < resumeData.experienceGroups.length - 1) {
       y += SPACE_BETWEEN_ENTRIES - 2;
     }
   }
