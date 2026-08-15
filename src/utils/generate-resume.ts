@@ -14,7 +14,7 @@ const CONTENT_WIDTH = PAGE_WIDTH - MARGIN_LEFT - MARGIN_RIGHT;
 const FONT_NAME = 18;
 const FONT_CONTACT = 9;
 const FONT_SECTION_HEADER = 10.5;
-const FONT_ENTRY_TITLE = 10;
+const FONT_ENTRY_TITLE = 9.5;
 const FONT_BODY = 9.5;
 const FONT_BULLET = 9.5;
 
@@ -132,19 +132,10 @@ export function downloadResume(): void {
     const rolesWithContent = group.roles.filter((role) => role.jobdesc.length > 0);
     if (rolesWithContent.length === 0) continue;
 
-    ensureSpace(8);
-    doc.setFont("helvetica", "bold");
-    doc.setFontSize(FONT_ENTRY_TITLE);
-    doc.text(group.company, MARGIN_LEFT, y);
-    doc.setFont("helvetica", "normal");
-    doc.setFontSize(FONT_BODY);
-    doc.text(group.country, PAGE_WIDTH - MARGIN_RIGHT, y, { align: "right" });
-    y += LINE_HEIGHT_BODY + 1.5;
-
     for (let j = 0; j < rolesWithContent.length; j++) {
       const role = rolesWithContent[j];
       drawRoleLine(role.role, role.period);
-      drawSubLine(role.type);
+      drawSubLine(`${group.company} | ${role.type} (${role.location})`);
 
       for (const bullet of role.jobdesc) {
         drawBullet(bullet);

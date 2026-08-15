@@ -64,6 +64,19 @@ const RoleEntry: React.FC<{
             >
               {exp.type}
             </span>
+            <span
+              className={`text-[10px] font-medium px-2 py-0.5 rounded-full border ${
+                exp.location === "Remote"
+                  ? isDarkTheme
+                    ? "text-sky-400 bg-sky-500/10 border-sky-500/20"
+                    : "text-sky-600 bg-sky-50 border-sky-200"
+                  : isDarkTheme
+                    ? "text-orange-400 bg-orange-500/10 border-orange-500/20"
+                    : "text-orange-600 bg-orange-50 border-orange-200"
+              }`}
+            >
+              {exp.location}
+            </span>
           </div>
           <span
             className={`text-[11px] font-mono whitespace-nowrap ${

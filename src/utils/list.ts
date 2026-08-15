@@ -35,6 +35,7 @@ export const experienceList = [
   {
     role: "Machine Learning Engineer",
     type: "Internship",
+    location: "Remote",
     color: "border-green-600",
     company: "FlyRank.ai",
     country: "USA",
@@ -45,6 +46,7 @@ export const experienceList = [
   {
     role: "Backend Engineer",
     type: "Full-Time",
+    location: "Remote",
     color: "border-indigo-600",
     company: "axrail.ai",
     country: "Malaysia",
@@ -59,6 +61,7 @@ export const experienceList = [
   {
     role: "Fullstack Engineer",
     type: "Internship",
+    location: "Remote",
     color: "border-green-600",
     company: "Vallidge Consulting",
     country: "Singapore",
@@ -71,6 +74,7 @@ export const experienceList = [
     {
     role: "Software Engineer",
     type: "Contract",
+    location: "Remote",
     color: "border-indigo-600",
     company: "Liberty Tech",
     country: "USA",
@@ -93,6 +97,7 @@ export const experienceList = [
   {
     role: "Backend Engineer Trainee",
     type: "Contract",
+    location: "Remote",
     color: "border-indigo-600",
     company: "axrail.ai",
     country: "Malaysia",
@@ -107,6 +112,7 @@ export const experienceList = [
   {
     role: "Fullstack Developer",
     type: "Freelance",
+    location: "Remote",
     color: "border-pink-600",
     company: "Ciputra Golf Club & Hotel Surabaya",
     country: "Indonesia",
@@ -128,6 +134,7 @@ export const experienceList = [
   {
     role: "Backend Developer",
     type: "Freelance",
+    location: "Remote",
     color: "border-pink-600",
     company: "Tokpin",
     country: "Indonesia",
@@ -140,6 +147,7 @@ export const experienceList = [
   {
     role: "Project Manager & Backend Developer",
     type: "Internship",
+    location: "On-site",
     color: "border-green-600",
     company: "Apple Developer Academy @UC",
     country: "Indonesia",
