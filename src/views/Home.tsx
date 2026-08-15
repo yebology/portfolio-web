@@ -60,7 +60,7 @@ export const Home: React.FC = () => {
               </span>
               <span className="text-violet-400">
                 <Typewriter
-                  words={["Backend Engineer", "AI Engineer"]}
+                  words={["AI Backend Engineer"]}
                   cursor
                   cursorBlinking
                   cursorStyle="_"

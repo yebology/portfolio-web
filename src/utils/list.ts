@@ -50,9 +50,9 @@ export const experienceList = [
     country: "Malaysia",
     period: "Apr 2026 - Present",
     jobdesc: [
-      "Built an AI document generation system on AWS Bedrock, now adopted across 3 internal divisions, eliminating manual SOW creation from scratch.",
-      "Built a project knowledge chatbot using the WikiLLM method on AWS Bedrock. Lets newcomers onboard by asking questions instead of digging through docs.",
-      "Developed an AI-driven mobile test automation tool for Android and iOS using Kiro CLI. Auto-generates and runs test cases per session, no manual test scripts needed.",
+      "Shipped an AI document generation system on AWS Bedrock that replaced manual SOW drafting across 3 divisions, cutting document turnaround from days to minutes.",
+      "Launched a WikiLLM-powered knowledge chatbot on AWS Bedrock, cutting new-hire onboarding time by letting them ask questions instead of searching docs.",
+      "Built an AI-driven mobile test automation tool for Android and iOS using Kiro CLI, removing the need for manual test scripts on every QA session.",
     ],
     skills: ["Python", "Amazon Web Services (AWS)", "Amazon Bedrock", "WikiLLM Method"],
   },
@@ -62,9 +62,9 @@ export const experienceList = [
     color: "border-green-600",
     company: "Vallidge Consulting",
     country: "Singapore",
-    period: "Mar 2026 - Present",
+    period: "Mar 2026 - Aug 2026",
     jobdesc: [
-      "Engineered 4 production trading bots (candlestick patterns, combined signals, Bollinger Bands, support/resistance), each with REST control APIs and full trade history persistence for analytics.",
+      "Shipped 4 trading bots (candlestick, combined signals, Bollinger Bands, support/resistance) with REST control APIs, enabling real-time strategy execution and analysis for the team.",
     ],
     skills: ["FastAPI", "Django", "MariaDB"],
   },
@@ -76,7 +76,7 @@ export const experienceList = [
     country: "USA",
     period: "Dec 2025 - Present",
     jobdesc: [
-      "Built an AI-assisted IoT management platform with real-time monitoring, multi-tenant RBAC, and prompt-based dashboard generation.",
+      "Delivered an AI-assisted IoT platform with real-time monitoring and multi-tenant RBAC, giving clients prompt-based dashboard generation instead of manual config.",
       "Shipped a GitHub Actions CI/CD pipeline that auto-deploys to VPS on every push to main, eliminating all manual deployment steps and reducing release friction to zero for the engineering team.",
     ],
     skills: [
@@ -98,9 +98,9 @@ export const experienceList = [
     country: "Malaysia",
     period: "Jan 2026 - Apr 2026",
     jobdesc: [
-      "Architected and deployed serverless applications across 10+ AWS services using CloudFormation, fully automating infrastructure provisioning with zero manual setup.",
-      "Executed full performance test suite (smoke, load, stress, volume) using k6, identifying bottlenecks and documenting baseline metrics that informed backend optimization.",
-      "Automated 180+ test scenarios with AI-assisted testing, expanding coverage across axrail's core APIs without proportional manual effort.",
+      "Provisioned serverless infrastructure across 10+ AWS services via CloudFormation, eliminating manual setup and making environment spin-up fully repeatable.",
+      "Ran full-spectrum performance tests (smoke, load, stress, volume) with k6, surfacing bottlenecks that directly shaped backend optimization priorities.",
+      "Scaled test coverage to 180+ scenarios using AI-assisted testing, multiplying QA output without adding manual testing headcount.",
     ],
     skills: ["Python", "Amazon Web Services (AWS)", "DVA-C02"],
   },
@@ -112,7 +112,7 @@ export const experienceList = [
     country: "Indonesia",
     period: "Dec 2025 - Apr 2026",
     jobdesc: [
-      "Delivered a PWA replacing paper-based workflows at one of East Java's largest golf courses, used daily by foremen and supervisors for field reporting.",
+      "Replaced paper-based field reporting with a PWA now used daily by foremen and supervisors at one of East Java's largest golf courses.",
     ],
     skills: [
       "Next.js (TypeScript)",
@@ -133,7 +133,7 @@ export const experienceList = [
     country: "Indonesia",
     period: "Dec 2025 - Mar 2026",
     jobdesc: [
-      "Built a containerized backend for a supermarket POS handling auth, attendance tracking, and transaction processing for daily store operations.",
+      "Delivered a containerized POS backend handling auth, attendance, and transactions, powering daily store operations for a supermarket.",
     ],
     skills: ["Golang (Fiber)", "GORM", "PostgreSQL", "Docker"],
   },
@@ -145,8 +145,8 @@ export const experienceList = [
     country: "Indonesia",
     period: "Mar 2025 - Dec 2025",
     jobdesc: [
-      "Led a 5-person cross-functional team to deliver a physiotherapy adherence app in 3 months, managing sprint backlog, resolving blockers, and coordinating design-to-deployment.",
-      "Owned the entire backend solo: REST API design, PostgreSQL schema, business logic, and deployment.",
+      "Led a 5-person team to ship a physiotherapy adherence app in 3 months, keeping sprints on track and unblocking delivery end-to-end.",
+      "Single-handedly built the entire backend, from API and schema to business logic and deployment, enabling the team to hit launch without a dedicated backend hire.",
     ],
     skills: [
       "Golang (Fiber)",

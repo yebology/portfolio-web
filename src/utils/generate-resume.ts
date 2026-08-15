@@ -131,8 +131,8 @@ export function downloadResume(): void {
     const exp = resumeData.experiences[i];
     if (exp.jobdesc.length === 0) continue;
 
-    drawRoleLine(exp.role, exp.period);
-    drawSubLine(`${exp.company} - ${exp.country} | ${exp.type}`);
+    drawRoleLine(exp.company, exp.period);
+    drawSubLine(`${exp.role} - ${exp.country} | ${exp.type}`);
 
     for (const bullet of exp.jobdesc) {
       drawBullet(bullet);
