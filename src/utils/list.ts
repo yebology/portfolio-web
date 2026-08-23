@@ -1,4 +1,9 @@
-import { IconBrandGithub, IconBrandInstagram, IconBrandLinkedin, IconMail } from "@tabler/icons-react";
+import {
+  IconBrandGithub,
+  IconBrandInstagram,
+  IconBrandLinkedin,
+  IconMail,
+} from "@tabler/icons-react";
 
 export const navList = [
   { title: "Home", sectionId: "home" },
@@ -52,11 +57,19 @@ export const experienceList = [
     country: "Malaysia",
     period: "Apr 2026 - Present",
     jobdesc: [
-      "Shipped an AI document generation system on AWS Bedrock that replaced manual SOW drafting across 3 divisions, cutting document turnaround from days to minutes.",
-      "Launched a WikiLLM-powered knowledge chatbot on AWS Bedrock, cutting new-hire onboarding time by letting them ask questions instead of searching docs.",
+      "Shipped an AI document generation system on AWS infrastructure that replaced manual SOW drafting across 3 divisions, cutting document turnaround from days to minutes.",
+      "Enhanced AP/AR modules for a multi-tenant SaaS finance product, shipping invoice management, 3-way matching, and approval workflow features on AWS infrastructure based.",
+      "Launched a WikiLLM-powered knowledge chatbot on AWS infrastructure-based, cutting new-hire onboarding time by letting them ask questions instead of searching docs.",
       "Built an AI-driven mobile test automation tool for Android and iOS using Kiro CLI, removing the need for manual test scripts on every QA session.",
     ],
-    skills: ["Python", "Amazon Web Services (AWS)", "Amazon Bedrock", "WikiLLM Method"],
+    skills: [
+      "Python",
+      "AWS Compute & Integration (Lambda, API Gateway, SQS, EventBridge, Bedrock)",
+      "AWS Storage & Delivery (DynamoDB, S3, CloudFront)",
+      "AWS Infra & CI/CD (CloudFormation/CDK, CodePipeline)",
+      "AWS Security & Monitoring (Cognito, CloudWatch)",
+      "WikiLLM Method",
+    ],
   },
   {
     role: "Fullstack Engineer",
@@ -67,11 +80,11 @@ export const experienceList = [
     country: "Singapore",
     period: "Mar 2026 - Aug 2026",
     jobdesc: [
-      "Shipped 4 trading bots (candlestick, combined signals, Bollinger Bands, support/resistance) with REST control APIs, enabling real-time strategy execution and analysis for the team.",
+      "Shipped 5 trading bots (candlestick, combined signals, Bollinger Bands (long & short), support/resistance) with REST control APIs, enabling real-time strategy execution and analysis for the team.",
     ],
-    skills: ["FastAPI", "Django", "MariaDB"],
+    skills: ["FastAPI", "Django", "MariaDB", "React"],
   },
-    {
+  {
     role: "Software Engineer",
     type: "Contract",
     location: "Remote",
@@ -81,6 +94,7 @@ export const experienceList = [
     period: "Dec 2025 - Present",
     jobdesc: [
       "Delivered an AI-assisted IoT platform with real-time monitoring and multi-tenant RBAC, giving clients prompt-based dashboard generation instead of manual config.",
+      "Built an AWS-based service to ingest and process satellite telemetry data from Globalstar for IoT devices.",
       "Shipped a GitHub Actions CI/CD pipeline that auto-deploys to VPS on every push to main, eliminating all manual deployment steps and reducing release friction to zero for the engineering team.",
     ],
     skills: [
@@ -91,7 +105,8 @@ export const experienceList = [
       "Docker",
       "CI/CD",
       "GitHub Actions",
-      "VPS"
+      "VPS",
+      "Amazon Web Services (AWS)",
     ],
   },
   {
@@ -107,7 +122,15 @@ export const experienceList = [
       "Ran full-spectrum performance tests (smoke, load, stress, volume) with k6, surfacing bottlenecks that directly shaped backend optimization priorities.",
       "Scaled test coverage to 180+ scenarios using AI-assisted testing, multiplying QA output without adding manual testing headcount.",
     ],
-    skills: ["Python", "Amazon Web Services (AWS)", "DVA-C02"],
+    skills: [
+      "Python",
+      "AWS Compute & Integration (Lambda, API Gateway, SQS, EventBridge, Bedrock)",
+      "AWS Storage & Delivery (DynamoDB, S3, CloudFront)",
+      "AWS Infra & CI/CD (CloudFormation/CDK, CodePipeline)",
+      "AWS Security & Monitoring (Cognito, CloudWatch)",
+      "AWS Certified Developer – Associate (DVA-C02)",
+      "React",
+    ],
   },
   {
     role: "Fullstack Developer",
@@ -165,6 +188,7 @@ export const experienceList = [
     ],
   },
 ];
+
 import certifate from "../assets/certificate.jpeg";
 import finalis from "../assets/finalis.jpeg";
 import codefest_ig from "../assets/codefest_ig.png";
@@ -176,19 +200,15 @@ import terserah_team_photos from "../assets/terserah_team_photos.jpeg";
 import scholarship_certificate from "../assets/scholarship_certificate.jpeg";
 
 export const achievementList = [
-    {
+  {
     title: "BlocTenderID - Top 7 Finalist of GarudaHacks 6.0 Hackathon",
     role: "Smart Contract & Web3 Integration Developer",
     contributions: [
       "Built DAO-governed ERC-721 smart contracts on Optimism (Ethereum L2) for an anti-nepotism blockchain-based public tender platform using Foundry (Solidity).",
       "Enabled secure wallet access and frontend interaction with on-chain smart contracts using Xellar & Wagmi.",
     ],
-    references: [
-      { label: "Finalist Announcement", url: "#" },
-    ],
-    images: [
-      { src: finalis, alt: "Finalist Announcement" },
-    ],
+    references: [{ label: "Finalist Announcement", url: "#" }],
+    images: [{ src: finalis, alt: "Finalist Announcement" }],
   },
   {
     title: "2nd Place in Codefest ICP Hub Indonesia Hackathon 7.0 (2024)",
@@ -198,9 +218,18 @@ export const achievementList = [
       "Secure transactions and streamlined asset management with Plug Wallet and Pinata IPFS.",
     ],
     references: [
-      { label: "Instagram Post From Universitas Ciputra (Slide 2)", url: "https://www.instagram.com/p/DDWSw-bybzJ/" },
-      { label: "Instagram Post From Codefest Indonesia (Slide 2)", url: "https://www.instagram.com/p/DCYu6fMzAoI/" },
-      { label: "Winner Certificate", url: "https://drive.google.com/file/d/1fgkQQEl2YKP7gZ1k4PLUiSzHU0tn_dyU/view" },
+      {
+        label: "Instagram Post From Universitas Ciputra (Slide 2)",
+        url: "https://www.instagram.com/p/DDWSw-bybzJ/",
+      },
+      {
+        label: "Instagram Post From Codefest Indonesia (Slide 2)",
+        url: "https://www.instagram.com/p/DCYu6fMzAoI/",
+      },
+      {
+        label: "Winner Certificate",
+        url: "https://drive.google.com/file/d/1fgkQQEl2YKP7gZ1k4PLUiSzHU0tn_dyU/view",
+      },
     ],
     images: [
       { src: certifate, alt: "Certificate" },
@@ -215,9 +244,18 @@ export const achievementList = [
       "Crafted an exceptional user experience through creative and innovative app design on A3 paper.",
     ],
     references: [
-      { label: "Article on Kompas.com", url: "https://www.kompas.com/edu/read/2023/11/13/094059871/wsu-hadirkan-launch-pad-dorong-inovasi-pelajar-dan-mahasiswa-di-surabaya" },
-      { label: "Instagram Post From Universitas Ciputra (Slide 1)", url: "https://www.instagram.com/p/C2EGCYFht-c/" },
-      { label: "Winner Certificate", url: "https://drive.google.com/file/d/1h7alWPpnG8YCevk7t-HIwhk9ScdwRQ7I/view" },
+      {
+        label: "Article on Kompas.com",
+        url: "https://www.kompas.com/edu/read/2023/11/13/094059871/wsu-hadirkan-launch-pad-dorong-inovasi-pelajar-dan-mahasiswa-di-surabaya",
+      },
+      {
+        label: "Instagram Post From Universitas Ciputra (Slide 1)",
+        url: "https://www.instagram.com/p/C2EGCYFht-c/",
+      },
+      {
+        label: "Winner Certificate",
+        url: "https://drive.google.com/file/d/1h7alWPpnG8YCevk7t-HIwhk9ScdwRQ7I/view",
+      },
     ],
     images: [
       { src: winner_photo_wsu, alt: "Winner photo" },
@@ -231,7 +269,10 @@ export const achievementList = [
       "Crafted an exceptional user experience through creative and innovative app design on A3 paper.",
     ],
     references: [
-      { label: "Winner Certificate", url: "https://drive.google.com/file/d/1Vd7nJvJRUzimlYEQB0bLNKkizn-xyyzA/view" },
+      {
+        label: "Winner Certificate",
+        url: "https://drive.google.com/file/d/1Vd7nJvJRUzimlYEQB0bLNKkizn-xyyzA/view",
+      },
     ],
     images: [
       { src: terserah_team_photos, alt: "Team photo" },
@@ -245,11 +286,12 @@ export const achievementList = [
       "Awarded a full-tuition scholarship for a four-year undergraduate program at Universitas Ciputra Surabaya and consistently maintained a GPA above 3.5.",
     ],
     references: [
-      { label: "Recipient Statement Letter", url: "https://drive.google.com/file/d/19BwmV4WZB6zzz6uM-VKDr9tyMBfn-knU/view" },
+      {
+        label: "Recipient Statement Letter",
+        url: "https://drive.google.com/file/d/19BwmV4WZB6zzz6uM-VKDr9tyMBfn-knU/view",
+      },
     ],
-    images: [
-      { src: scholarship_certificate, alt: "Scholarship certificate" },
-    ],
+    images: [{ src: scholarship_certificate, alt: "Scholarship certificate" }],
   },
 ];
 
@@ -453,40 +495,79 @@ export const skillsList = [
   {
     category: "Backend",
     items: [
-      { name: "Golang (Fiber)", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" },
-      { name: "Python (FastAPI, Django)", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+      {
+        name: "Golang (Fiber)",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg",
+      },
+      {
+        name: "Python (FastAPI, Django)",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+      },
     ],
   },
   {
     category: "AI/ML",
     items: [
-      { name: "LLM Integration", logo: "https://api.iconify.design/carbon:machine-learning.svg?color=%23a78bfa", logoLight: "https://api.iconify.design/carbon:machine-learning.svg?color=%237c3aed" },
+      {
+        name: "LLM Integration",
+        logo: "https://api.iconify.design/carbon:machine-learning.svg?color=%23a78bfa",
+        logoLight:
+          "https://api.iconify.design/carbon:machine-learning.svg?color=%237c3aed",
+      },
       { name: "WikiLLM Method", logo: "/wikillm.svg" },
     ],
   },
   {
     category: "Cloud & DevOps",
     items: [
-      { name: "AWS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" },
-      { name: "Docker", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
+      {
+        name: "AWS",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+      },
+      {
+        name: "Docker",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+      },
       { name: "CodePipeline", logo: "/codepipeline.png" },
-      { name: "GitHub Actions", logo: "/github-dark.svg", logoLight: "/github-light.svg" },
+      {
+        name: "GitHub Actions",
+        logo: "/github-dark.svg",
+        logoLight: "/github-light.svg",
+      },
     ],
   },
   {
     category: "Database",
     items: [
-      { name: "PostgreSQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" },
-      { name: "DynamoDB", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dynamodb/dynamodb-original.svg" },
-      { name: "MariaDB", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" },
+      {
+        name: "PostgreSQL",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+      },
+      {
+        name: "DynamoDB",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dynamodb/dynamodb-original.svg",
+      },
+      {
+        name: "MariaDB",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg",
+      },
     ],
   },
   {
     category: "Frontend",
     items: [
-      { name: "TypeScript", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
-      { name: "Next.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
-      { name: "React", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+      {
+        name: "TypeScript",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+      },
+      {
+        name: "Next.js",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+      },
+      {
+        name: "React",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+      },
     ],
   },
 ];
@@ -499,6 +580,7 @@ export const certificationList = [
     expires: "Feb 2029",
     credentialId: "b7e7a145-4d18-4964-afff-785fa1d5a7f5",
     url: "https://www.credly.com/badges/b7e7a145-4d18-4964-afff-785fa1d5a7f5/public_url",
-    badge: "https://images.credly.com/size/680x680/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png",
+    badge:
+      "https://images.credly.com/size/680x680/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png",
   },
 ];
