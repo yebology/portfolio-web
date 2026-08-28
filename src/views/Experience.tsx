@@ -4,7 +4,7 @@ import { groupAndSortExperience, type GroupedExperience } from "@/utils/sort-exp
 import { useTheme } from "@/context/ThemeContext";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { motion } from "framer-motion";
-import { Building2, MapPin } from "lucide-react";
+import { Building2, ExternalLink, MapPin } from "lucide-react";
 
 const typeColors: Record<string, { dark: string; light: string }> = {
   Contract: {
@@ -102,6 +102,23 @@ const RoleEntry: React.FC<{
             </li>
           ))}
         </ul>
+
+        {/* Report link */}
+        {"reportUrl" in exp && exp.reportUrl && (
+          <a
+            href={exp.reportUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`inline-flex items-center gap-1 mt-2.5 text-[12px] font-medium transition-colors ${
+              isDarkTheme
+                ? "text-violet-400 hover:text-violet-300"
+                : "text-violet-600 hover:text-violet-500"
+            }`}
+          >
+            View research report
+            <ExternalLink size={11} />
+          </a>
+        )}
 
         {/* Skills */}
         <div className="flex flex-wrap gap-1.5 mt-3">

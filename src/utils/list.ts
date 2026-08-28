@@ -44,9 +44,20 @@ export const experienceList = [
     color: "border-green-600",
     company: "FlyRank.ai",
     country: "USA",
-    period: "Jul 2026 - Present",
-    jobdesc: [],
-    skills: [],
+    period: "Jul 2026 - Aug 2026",
+    reportUrl: "https://yebology.github.io/flyrank-ml-internship",
+    jobdesc: [
+      "Built and validated a content-decline ranking pipeline on a real search-performance warehouse (817 pages, 5 clients, 4 months of daily data), benchmarking a rule-based baseline against 4 ML models (Logistic Regression, Decision Tree, Random Forest, Gradient Boosting).",
+      "Caught a validation flaw where random train/test splits leaked client-specific patterns; redesigned with leave-one-client-out cross-validation, revealing the baseline actually outperformed every ML model (Precision@50 of 0.92 vs. 23.7% base rate).",
+      "Ran a leakage audit — including injecting a label-derived feature to confirm the test harness detects leakage (AUC jumped ~0.79 to ~0.92) — before finalizing a leakage-free feature set.",
+      "Authored and deployed a public research report (GitHub Pages) with full methodology, honest validation results, and a human-reviewed action playbook.",
+    ],
+    skills: [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "Cross-Validation & Leakage Auditing",
+    ],
   },
   {
     role: "Backend Engineer",
