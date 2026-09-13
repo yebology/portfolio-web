@@ -44,7 +44,7 @@ export const experienceList = [
     color: "border-green-600",
     company: "FlyRank.ai",
     country: "USA",
-    period: "Jul 2026 - Aug 2026",
+    period: "Jul 2026 - Sept 2026",
     reportUrl: "https://yebology.github.io/flyrank-ml-internship",
     jobdesc: [
       "Built and validated a content-decline ranking pipeline on a real search-performance warehouse (817 pages, 5 clients, 4 months of daily data), benchmarking a rule-based baseline against 4 ML models (Logistic Regression, Decision Tree, Random Forest, Gradient Boosting).",
@@ -75,6 +75,7 @@ export const experienceList = [
     ],
     skills: [
       "Python",
+      "React",
       "AWS Compute & Integration (Lambda, API Gateway, SQS, EventBridge, Bedrock)",
       "AWS Storage & Delivery (DynamoDB, S3, CloudFront)",
       "AWS Infra & CI/CD (CloudFormation/CDK, CodePipeline)",
@@ -89,9 +90,9 @@ export const experienceList = [
     color: "border-green-600",
     company: "Vallidge Consulting",
     country: "Singapore",
-    period: "Mar 2026 - Aug 2026",
+    period: "Mar 2026 - Present",
     jobdesc: [
-      "Shipped 5 trading bots (candlestick, combined signals, Bollinger Bands (long & short), support/resistance) with REST control APIs, enabling real-time strategy execution and analysis for the team.",
+      "Shipped 5 trading bots (candlestick, combined signals, Bollinger Bands (long & short), support/resistance) with REST control APIs, letting the team start, stop, and monitor strategies programmatically instead of manual execution.",
     ],
     skills: ["FastAPI", "Django", "MariaDB", "React"],
   },
@@ -102,7 +103,7 @@ export const experienceList = [
     color: "border-indigo-600",
     company: "Liberty Tech",
     country: "USA",
-    period: "Dec 2025 - Present",
+    period: "Dec 2025 - Sept 2026",
     jobdesc: [
       "Delivered an AI-assisted IoT platform with real-time monitoring and multi-tenant RBAC, giving clients prompt-based dashboard generation instead of manual config.",
       "Built an AWS-based service to ingest and process satellite telemetry data from Globalstar for IoT devices.",
@@ -152,7 +153,7 @@ export const experienceList = [
     country: "Indonesia",
     period: "Dec 2025 - Apr 2026",
     jobdesc: [
-      "Replaced paper-based field reporting with a PWA now used daily by foremen and supervisors at one of East Java's largest golf courses.",
+      "Replaced paper-based daily and weekly field reporting with a PWA, eliminating manual recap and physical audit storage, now used daily by foremen and supervisors at one of East Java's largest golf courses.",
     ],
     skills: [
       "Next.js (TypeScript)",
@@ -519,6 +520,10 @@ export const skillsList = [
   {
     category: "AI/ML",
     items: [
+      {
+        name: "scikit-learn",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg",
+      },
       {
         name: "LLM Integration",
         logo: "https://api.iconify.design/carbon:machine-learning.svg?color=%23a78bfa",

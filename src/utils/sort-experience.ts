@@ -8,6 +8,8 @@ export interface GroupedExperience {
   roles: Experience[];
 }
 
+const MONTH_KEY_LENGTH = 3;
+
 const MONTH_INDEX: Record<string, number> = {
   Jan: 0,
   Feb: 1,
@@ -25,12 +27,14 @@ const MONTH_INDEX: Record<string, number> = {
 
 /**
  * Parses a "MMM YYYY" string into a comparable timestamp.
+ * Month names are normalized to their 3-letter form so variants like
+ * "Sept" or "September" resolve to the same index as "Sep".
  * Falls back to 0 (epoch) if the string cannot be parsed.
  */
 const parseMonthYear = (value: string): number => {
   const trimmed = value.trim();
   const [monthStr, yearStr] = trimmed.split(" ");
-  const month = MONTH_INDEX[monthStr];
+  const month = MONTH_INDEX[monthStr?.slice(0, MONTH_KEY_LENGTH) ?? ""];
   const year = Number(yearStr);
   if (month === undefined || Number.isNaN(year)) return 0;
   return new Date(year, month, 1).getTime();
