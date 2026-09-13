@@ -7,6 +7,10 @@ import { motion } from "framer-motion";
 import { Building2, ExternalLink, MapPin } from "lucide-react";
 
 const typeColors: Record<string, { dark: string; light: string }> = {
+  "Full-Time": {
+    dark: "text-rose-400 bg-rose-500/10 border-rose-500/20",
+    light: "text-rose-600 bg-rose-50 border-rose-200",
+  },
   Contract: {
     dark: "text-violet-400 bg-violet-500/10 border-violet-500/20",
     light: "text-violet-600 bg-violet-50 border-violet-200",
@@ -26,7 +30,7 @@ const RoleEntry: React.FC<{
   isLast: boolean;
 }> = ({ exp, isLast }) => {
   const { isDarkTheme } = useTheme();
-  const colors = typeColors[exp.type] || typeColors.Contract;
+  const colors = typeColors[exp.type] ?? typeColors.Contract;
 
   return (
     <div className={`relative flex gap-4 ${!isLast ? "pb-6" : ""}`}>
