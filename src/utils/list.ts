@@ -47,16 +47,17 @@ export const experienceList = [
     period: "Jul 2026 - Sept 2026",
     reportUrl: "https://yebology.github.io/flyrank-ml-internship",
     jobdesc: [
-      "Built and validated a content-decline ranking pipeline on a real search-performance warehouse (817 pages, 5 clients, 4 months of daily data), benchmarking a rule-based baseline against 4 ML models (Logistic Regression, Decision Tree, Random Forest, Gradient Boosting).",
-      "Caught a validation flaw where random train/test splits leaked client-specific patterns; redesigned with leave-one-client-out cross-validation, revealing the baseline actually outperformed every ML model (Precision@50 of 0.92 vs. 23.7% base rate).",
-      "Ran a leakage audit — including injecting a label-derived feature to confirm the test harness detects leakage (AUC jumped ~0.79 to ~0.92) — before finalizing a leakage-free feature set.",
-      "Authored and deployed a public research report (GitHub Pages) with full methodology, honest validation results, and a human-reviewed action playbook.",
+      "Built a content-decline ranking pipeline on real search data (817 pages, 5 clients, 4 months of daily data) and benchmarked a rule-based baseline against 4 ML models.",
+      "Caught a train/test leakage flaw and redesigned validation with leave-one-client-out cross-validation, showing the rule-based baseline beat every ML model (Precision@50 of 0.92 vs. 23.7% base rate).",
+      "Audited for leakage, including injecting a label-derived feature to prove the test harness catches it (AUC ~0.79 to ~0.92), before finalizing a leakage-free feature set.",
+      "Published a public research report with full methodology, honest validation results, and a human-reviewed action playbook.",
     ],
     skills: [
       "Python",
       "scikit-learn",
       "Pandas",
-      "Cross-Validation & Leakage Auditing",
+      "Cross-Validation",
+      "Leakage Auditing",
     ],
   },
   {
@@ -78,10 +79,14 @@ export const experienceList = [
     skills: [
       "Python",
       "React",
-      "AWS Compute & Integration (Lambda, API Gateway, SQS, EventBridge, Bedrock)",
-      "AWS Storage & Delivery (DynamoDB, S3, CloudFront)",
-      "AWS Infra & CI/CD (CloudFormation/CDK, CodePipeline)",
-      "AWS Security & Monitoring (Cognito, CloudWatch)",
+      "AWS Lambda",
+      "API Gateway",
+      "SQS",
+      "EventBridge",
+      "DynamoDB",
+      "Amazon Bedrock",
+      "AWS CDK",
+      "Kiro CLI",
       "WikiLLM Method",
     ],
   },
@@ -124,7 +129,7 @@ export const experienceList = [
     jobdesc: [
       "Delivered an AI-assisted IoT platform with real-time monitoring and multi-tenant RBAC, giving clients prompt-based dashboard generation instead of manual config.",
       "Built an AWS-based service to ingest and process satellite telemetry data from Globalstar for IoT devices.",
-      "Shipped a GitHub Actions CI/CD pipeline that auto-deploys to VPS on every push to main, eliminating all manual deployment steps and reducing release friction to zero for the engineering team.",
+      "Shipped a GitHub Actions CI/CD pipeline that auto-deploys to a VPS on every push to main, eliminating manual deployments.",
     ],
     skills: [
       "Next.js (TypeScript)",
@@ -135,7 +140,7 @@ export const experienceList = [
       "CI/CD",
       "GitHub Actions",
       "VPS",
-      "Amazon Web Services (AWS)",
+      "AWS",
     ],
   },
   {
@@ -153,12 +158,13 @@ export const experienceList = [
     ],
     skills: [
       "Python",
-      "AWS Compute & Integration (Lambda, API Gateway, SQS, EventBridge, Bedrock)",
-      "AWS Storage & Delivery (DynamoDB, S3, CloudFront)",
-      "AWS Infra & CI/CD (CloudFormation/CDK, CodePipeline)",
-      "AWS Security & Monitoring (Cognito, CloudWatch)",
-      "AWS Certified Developer – Associate (DVA-C02)",
       "React",
+      "AWS CloudFormation",
+      "AWS Lambda",
+      "API Gateway",
+      "DynamoDB",
+      "k6",
+      "AI-assisted Testing",
     ],
   },
   {
@@ -170,7 +176,7 @@ export const experienceList = [
     country: "Indonesia",
     period: "Dec 2025 - Apr 2026",
     jobdesc: [
-      "Replaced paper-based daily and weekly field reporting with a PWA, eliminating manual recap and physical audit storage, now used daily by foremen and supervisors at one of East Java's largest golf courses.",
+      "Delivered a PWA for a golf club client that replaced paper-based daily and weekly field reporting, eliminating manual recap and physical audit storage. Now used daily by foremen and supervisors at one of East Java's largest golf courses.",
     ],
     skills: [
       "Next.js (TypeScript)",
@@ -192,7 +198,7 @@ export const experienceList = [
     country: "Indonesia",
     period: "Dec 2025 - Mar 2026",
     jobdesc: [
-      "Delivered a containerized POS backend handling auth, attendance, and transactions, powering daily store operations for a supermarket.",
+      "Delivered a containerized POS backend for a supermarket client, handling auth, attendance, and transactions in daily store operations.",
     ],
     skills: ["Golang (Fiber)", "GORM", "PostgreSQL", "Docker"],
   },
