@@ -69,8 +69,7 @@ export const experienceList = [
     country: "Malaysia",
     period: "Apr 2026 - Mar 2027",
     jobdesc: [
-      "Shipped Account Payable modules on KIP.ai, a multi-tenant AWS finance product, including dynamic and flexible document matching.",
-      "Delivered 2 Account Payable PoCs and 1 production client, running sales demos and client sessions to gather requirements and feedback.",
+      "Delivered 2 Account Payable PoCs and 1 production client on KIP.ai, a multi-tenant AWS finance product, featuring dynamic and flexible document matching, with sales demos and client sessions to gather requirements and feedback.",
       "Sped up AI-powered document matching by 79–84% (220s to under 47s), cutting redundant AI scoring cycles by 43% with zero model throttling in tests.",
       "Fixed bulk-upload bottlenecks, cutting a 253-row CSV from 39 to 1.6 minutes (96%) and 244 PDFs from 20+ to 6 minutes (70%).",
       "Launched a WikiLLM-powered knowledge chatbot on AWS, cutting new-hire onboarding time by letting them ask questions instead of searching docs.",
