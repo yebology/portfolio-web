@@ -1,10 +1,11 @@
 import React from "react";
 import { useTheme } from "@/context/ThemeContext";
 import { motion } from "framer-motion";
+import { useCursorSpotlight } from "@/hooks/use-cursor-spotlight";
 
 const lines = [
   { prefix: "$", command: "echo $ROLE", delay: 0.4 },
-  { prefix: "→", command: "AI Backend engineer", delay: 0.55 },
+  { prefix: "→", command: "Backend Engineer (FDE)", delay: 0.55 },
   { prefix: "", command: "", delay: 0.65 },
   { prefix: "$", command: "echo $SHIPPING_TO", delay: 0.75 },
   { prefix: "→", command: "🇲🇾 MY · 🇸🇬 SG · 🇺🇸 US · 🇮🇩 ID", delay: 0.9 },
@@ -18,18 +19,23 @@ const lines = [
 
 export const BentoStats: React.FC = () => {
   const { isDarkTheme } = useTheme();
+  const { handleMouseMove } = useCursorSpotlight();
 
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, delay: 0.3 }}
-      className={`relative w-[320px] xl:w-[400px] rounded-2xl border overflow-hidden font-mono text-sm ${
+      onMouseMove={handleMouseMove}
+      className={`card-spotlight relative w-[320px] xl:w-[420px] rounded-2xl border font-mono text-sm ${
         isDarkTheme
-          ? "bg-white/[0.02] border-white/[0.06]"
-          : "bg-white/70 border-black/[0.06] shadow-lg shadow-black/[0.03]"
+          ? "bg-white/[0.02] border-white/[0.08] shadow-xl shadow-black/10"
+          : "bg-white/80 border-black/[0.06] shadow-xl shadow-black/[0.04]"
       }`}
     >
+      {/* Subtle top edge line */}
+      <div className="absolute top-0 left-4 right-4 h-px bg-gradient-to-r from-transparent via-white/[0.06] to-transparent" />
+
       {/* Terminal header */}
       <div
         className={`flex items-center gap-2 px-4 py-3 border-b ${
@@ -37,9 +43,9 @@ export const BentoStats: React.FC = () => {
         }`}
       >
         <div className="flex gap-1.5">
-          <div className="w-3 h-3 rounded-full bg-red-500/80" />
-          <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
-          <div className="w-3 h-3 rounded-full bg-green-500/80" />
+          <div className="w-3 h-3 rounded-full bg-red-500/60" />
+          <div className="w-3 h-3 rounded-full bg-yellow-500/60" />
+          <div className="w-3 h-3 rounded-full bg-green-500/60" />
         </div>
         <span
           className={`text-xs ml-2 ${
@@ -51,7 +57,7 @@ export const BentoStats: React.FC = () => {
       </div>
 
       {/* Terminal body */}
-      <div className="px-4 py-4 space-y-1">
+      <div className="relative z-10 px-4 py-4 space-y-1">
         {lines.map((line, i) => (
           <motion.div
             key={i}
@@ -64,7 +70,7 @@ export const BentoStats: React.FC = () => {
               <span
                 className={
                   line.prefix === "$"
-                    ? "text-violet-400 font-bold"
+                    ? "text-violet-400/60 font-bold"
                     : isDarkTheme
                     ? "text-zinc-600"
                     : "text-zinc-400"
@@ -95,7 +101,7 @@ export const BentoStats: React.FC = () => {
           transition={{ delay: 1.75 }}
           className="flex gap-2 mt-1"
         >
-          <span className="text-violet-400 font-bold">$</span>
+          <span className="text-violet-400/60 font-bold">$</span>
           <span
             className={`inline-block w-2 h-4 animate-pulse ${
               isDarkTheme ? "bg-zinc-400" : "bg-zinc-600"

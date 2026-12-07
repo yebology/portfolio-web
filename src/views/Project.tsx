@@ -32,8 +32,8 @@ const ProjectCard: React.FC<{
           : "bg-white/70 border border-black/[0.06] hover:border-violet-500/30 hover:shadow-lg hover:shadow-violet-500/5"
       }`}
     >
-      {/* Hover gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-violet-600/[0.03] to-fuchsia-600/[0.02] opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl" />
+      {/* Hover overlay */}
+      <div className="absolute inset-0 bg-white/[0.01] opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl" />
 
       <div className="relative z-10 flex flex-col h-full">
         {/* Header */}
@@ -41,7 +41,7 @@ const ProjectCard: React.FC<{
           <div className="flex items-start justify-between gap-2">
             <div className="flex flex-row items-center gap-2 flex-wrap">
               <a
-                className={`font-semibold text-sm md:text-base hover:text-violet-400 transition-colors ${
+                className={`font-semibold text-sm md:text-base hover:text-zinc-300 transition-colors ${
                   isDarkTheme ? "text-white" : "text-zinc-900"
                 }`}
                 href={project.url}
@@ -53,13 +53,9 @@ const ProjectCard: React.FC<{
               </a>
               <span
                 className={`rounded-full py-0.5 px-2.5 text-[10px] font-medium border ${
-                  project.type === "Personal Project"
-                    ? isDarkTheme
-                      ? "border-indigo-500/30 text-indigo-300 bg-indigo-500/10"
-                      : "border-indigo-500/30 text-indigo-600 bg-indigo-50"
-                    : isDarkTheme
-                    ? "border-pink-500/30 text-pink-300 bg-pink-500/10"
-                    : "border-pink-500/30 text-pink-600 bg-pink-50"
+                  isDarkTheme
+                    ? "border-white/[0.10] text-zinc-400 bg-white/[0.04]"
+                    : "border-zinc-200 text-zinc-600 bg-zinc-50"
                 }`}
               >
                 {project.type === "Personal Project" ? "Solo" : "Team"}
@@ -86,8 +82,8 @@ const ProjectCard: React.FC<{
                 key={i}
                 className={`text-xs md:text-[13px] leading-relaxed pl-4 relative before:absolute before:left-0 before:top-[7px] before:w-1.5 before:h-1.5 before:rounded-full ${
                   isDarkTheme
-                    ? "text-zinc-400 before:bg-violet-500/40"
-                    : "text-zinc-500 before:bg-violet-400/40"
+                    ? "text-zinc-400 before:bg-violet-500/50"
+                    : "text-zinc-500 before:bg-violet-400/50"
                 }`}
               >
                 {job}
@@ -125,8 +121,8 @@ const ProjectCard: React.FC<{
             onClick={() => setExpanded(!expanded)}
             className={`mt-4 flex items-center gap-1 text-xs font-medium transition-colors ${
               isDarkTheme
-                ? "text-violet-400 hover:text-violet-300"
-                : "text-violet-500 hover:text-violet-600"
+                ? "text-zinc-500 hover:text-zinc-300"
+                : "text-zinc-400 hover:text-zinc-600"
             }`}
           >
             {expanded ? (
@@ -176,8 +172,8 @@ export const Project: React.FC = () => {
             onClick={() => setShowAll(!showAll)}
             className={`flex items-center gap-2 rounded-full px-6 py-2.5 text-sm font-medium transition-all duration-300 ${
               isDarkTheme
-                ? "bg-violet-600/10 border border-violet-500/20 text-violet-300 hover:bg-violet-600/20 hover:border-violet-500/40"
-                : "bg-violet-50 border border-violet-200 text-violet-600 hover:bg-violet-100 hover:border-violet-300"
+                ? "bg-white/[0.04] border border-white/[0.08] text-zinc-400 hover:bg-white/[0.06] hover:border-white/[0.12]"
+                : "bg-zinc-50 border border-zinc-200 text-zinc-600 hover:bg-zinc-100 hover:border-zinc-300"
             }`}
           >
             {showAll ? (

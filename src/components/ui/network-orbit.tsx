@@ -28,7 +28,7 @@ export const NetworkOrbit: React.FC = () => {
       <div className="absolute inset-0 flex items-center justify-center">
         <div className="relative">
           <div className="w-3 h-3 rounded-full bg-violet-500" />
-          <div className="absolute inset-0 w-3 h-3 rounded-full bg-violet-400/40 animate-ping" />
+          <div className="absolute inset-0 w-3 h-3 rounded-full bg-violet-400/40" />
         </div>
       </div>
 

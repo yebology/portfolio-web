@@ -38,7 +38,7 @@ export const FloatingNavbar: React.FC = () => {
         }
       }
     };
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -50,9 +50,10 @@ export const FloatingNavbar: React.FC = () => {
     <nav
       className={`fixed bottom-4 left-2 right-2 z-50 md:hidden rounded-2xl border ${
         isDarkTheme
-          ? "bg-black/80 backdrop-blur-2xl border-white/[0.06]"
-          : "bg-white/80 backdrop-blur-2xl border-black/[0.06]"
+          ? "bg-black/80 backdrop-blur-2xl border-white/[0.06] shadow-xl shadow-black/40"
+          : "bg-white/80 backdrop-blur-2xl border-black/[0.06] shadow-xl shadow-black/10"
       }`}
+      aria-label="Mobile navigation"
     >
       <div className="flex justify-around items-center py-2.5">
         {navList.map((item) => {
@@ -61,7 +62,9 @@ export const FloatingNavbar: React.FC = () => {
             <button
               key={item.sectionId}
               onClick={() => scrollTo(item.sectionId)}
-              className="relative flex flex-col items-center gap-0.5 px-1.5 py-1 min-w-0"
+              className="relative flex flex-col items-center gap-0.5 px-1.5 py-1 min-w-0 focus-visible:ring-2 focus-visible:ring-violet-500 rounded-xl"
+              aria-label={item.title}
+              aria-current={isActive ? "true" : undefined}
             >
               {isActive && (
                 <motion.div
@@ -78,6 +81,7 @@ export const FloatingNavbar: React.FC = () => {
                     ? "text-zinc-500"
                     : "text-zinc-400"
                 }`}
+                aria-hidden="true"
               >
                 {icons[item.sectionId]}
               </span>

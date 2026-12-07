@@ -3,6 +3,45 @@ import { skillsList } from "@/utils/list";
 import { useTheme } from "@/context/ThemeContext";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { motion } from "framer-motion";
+import { useCursorSpotlight } from "@/hooks/use-cursor-spotlight";
+
+/** Single skill chip with hover/focus-visible border reveal and subtle scale. */
+const SkillChip: React.FC<{
+  name: string;
+  logo: string;
+  logoLight?: string;
+  isDarkTheme: boolean;
+}> = ({ name, logo, logoLight, isDarkTheme }) => {
+  const { handleMouseMove } = useCursorSpotlight();
+
+  return (
+    <div
+      onMouseMove={handleMouseMove}
+      className={[
+        "hover-surface card-spotlight flex items-center gap-3 px-4 py-3 rounded-xl border",
+        isDarkTheme
+          ? "bg-white/[0.03] border-transparent hover:bg-white/[0.05]"
+          : "bg-white/80 border-transparent hover:shadow-md",
+      ].join(" ")}
+    >
+      <img
+        src={isDarkTheme ? logo : (logoLight || logo)}
+        alt=""
+        className="w-6 h-6 md:w-7 md:h-7 object-contain"
+        loading="lazy"
+        width={28}
+        height={28}
+      />
+      <span
+        className={`text-sm font-medium whitespace-nowrap ${
+          isDarkTheme ? "text-zinc-300" : "text-zinc-700"
+        }`}
+      >
+        {name}
+      </span>
+    </div>
+  );
+};
 
 export const Skills: React.FC = () => {
   const { isDarkTheme } = useTheme();
@@ -11,57 +50,41 @@ export const Skills: React.FC = () => {
     <div className="px-6 md:px-16 lg:px-24">
       <SectionHeading title="Skills" subtitle="Tech I work with" />
 
-      <div className="mt-10 flex flex-col gap-8 max-w-3xl mx-auto">
+      <div className="mt-10 flex flex-col gap-10 max-w-5xl mx-auto">
         {skillsList.map((group, groupIndex) => (
           <motion.div
             key={group.category}
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: groupIndex * 0.1 }}
-            className="flex flex-col items-center gap-3"
+            transition={{
+              duration: 0.4,
+              delay: groupIndex * 0.1,
+              ease: [0.22, 1, 0.36, 1],
+            }}
+            className="flex flex-col items-center gap-4"
           >
             {/* Category label */}
             <span
-              className={`text-xs font-mono font-medium px-3 py-1 rounded-full border ${
+              className={`text-xs font-mono font-medium px-3 py-1.5 rounded-full border ${
                 isDarkTheme
-                  ? "text-zinc-400 border-white/[0.06] bg-white/[0.02]"
-                  : "text-zinc-500 border-black/[0.06] bg-black/[0.02]"
+                  ? "text-violet-300 border-violet-500/20 bg-violet-500/10"
+                  : "text-violet-600 border-violet-200 bg-violet-50"
               }`}
             >
               {group.category}
             </span>
 
-            {/* Skills row */}
-            <div className="flex flex-wrap justify-center gap-3">
-              {group.items.map((skill, i) => (
-                <motion.div
+            {/* Centered wrapping row of chips */}
+            <div className="flex flex-wrap justify-center gap-4">
+              {group.items.map((skill) => (
+                <SkillChip
                   key={skill.name}
-                  whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                  initial={{ opacity: 0, scale: 0.9 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.3, delay: groupIndex * 0.1 + i * 0.05 }}
-                  className={`flex items-center gap-2.5 px-4 py-2.5 rounded-xl border transition-colors duration-300 ${
-                    isDarkTheme
-                      ? "bg-white/[0.02] border-white/[0.06] hover:border-violet-500/30 hover:bg-white/[0.04]"
-                      : "bg-white/70 border-black/[0.06] hover:border-violet-500/30 hover:shadow-md"
-                  }`}
-                >
-                  <img
-                    src={isDarkTheme ? skill.logo : (skill.logoLight || skill.logo)}
-                    alt={skill.name}
-                    className="w-6 h-6 md:w-7 md:h-7 object-contain"
-                    loading="lazy"
-                  />
-                  <span
-                    className={`text-sm font-medium whitespace-nowrap ${
-                      isDarkTheme ? "text-zinc-300" : "text-zinc-700"
-                    }`}
-                  >
-                    {skill.name}
-                  </span>
-                </motion.div>
+                  name={skill.name}
+                  logo={skill.logo}
+                  logoLight={"logoLight" in skill ? skill.logoLight : undefined}
+                  isDarkTheme={isDarkTheme}
+                />
               ))}
             </div>
           </motion.div>
