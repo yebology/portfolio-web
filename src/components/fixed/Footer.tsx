@@ -29,7 +29,7 @@ export const Footer: React.FC = () => {
                 isDarkTheme ? "text-zinc-600" : "text-zinc-400"
               }`}
             >
-              © {new Date().getFullYear()} — built with React + Tailwind + Three.js
+              © {new Date().getFullYear()} Yobel Nathaniel Filipus
             </p>
           </div>
 
