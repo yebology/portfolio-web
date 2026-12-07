@@ -79,11 +79,7 @@ export const experienceList = [
     skills: [
       "Python",
       "React",
-      "AWS Lambda",
-      "API Gateway",
-      "SQS",
-      "EventBridge",
-      "DynamoDB",
+      "AWS Serverless",
       "Amazon Bedrock",
       "AWS CDK",
       "Kiro CLI",
@@ -159,10 +155,8 @@ export const experienceList = [
     skills: [
       "Python",
       "React",
+      "AWS Serverless",
       "AWS CloudFormation",
-      "AWS Lambda",
-      "API Gateway",
-      "DynamoDB",
       "k6",
       "AI-assisted Testing",
     ],
@@ -563,7 +557,6 @@ export const skillsList = [
         name: "Docker",
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
       },
-      { name: "CodePipeline", logo: "/codepipeline.png" },
       {
         name: "GitHub Actions",
         logo: "/github-dark.svg",
