@@ -3,6 +3,7 @@ import { useTheme } from "@/context/ThemeContext";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { StaggerContainer, StaggerItem } from "@/components/ui/animated-section";
 import { useCursorSpotlight } from "@/hooks/use-cursor-spotlight";
+import { SURFACE_DARK, SURFACE_LIGHT } from "@/lib/surface-styles";
 import { ExternalLink } from "lucide-react";
 import React from "react";
 
@@ -19,9 +20,7 @@ const CertCard: React.FC<{
       rel="noopener noreferrer"
       onMouseMove={handleMouseMove}
       className={`hover-surface card-spotlight relative group block p-6 md:p-8 rounded-2xl text-center overflow-hidden h-full focus-visible:ring-2 focus-visible:ring-violet-500 ${
-        isDarkTheme
-          ? "bg-white/[0.02] border border-white/[0.06] hover:bg-white/[0.05]"
-          : "bg-white/80 border border-black/[0.06] hover:shadow-md"
+        isDarkTheme ? SURFACE_DARK : SURFACE_LIGHT
       }`}
     >
       {/* Top accent line */}

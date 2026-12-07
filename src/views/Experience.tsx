@@ -7,6 +7,7 @@ import {
 import { useTheme } from "@/context/ThemeContext";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { useCursorSpotlight } from "@/hooks/use-cursor-spotlight";
+import { SURFACE_DARK, SURFACE_LIGHT } from "@/lib/surface-styles";
 import { motion } from "framer-motion";
 import { Building2, ExternalLink, MapPin } from "lucide-react";
 
@@ -174,9 +175,7 @@ const CompanyGroup: React.FC<{
       }}
       onMouseMove={handleMouseMove}
       className={`hover-surface card-spotlight rounded-2xl p-5 md:p-7 ${
-        isDarkTheme
-          ? "bg-white/[0.02] border border-white/[0.06] hover:bg-white/[0.05]"
-          : "bg-white/80 border border-zinc-200/80 hover:shadow-md"
+        isDarkTheme ? SURFACE_DARK : SURFACE_LIGHT
       }`}
     >
       {/* Top accent line */}

@@ -4,6 +4,7 @@ import { useTheme } from "@/context/ThemeContext";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { motion } from "framer-motion";
 import { useCursorSpotlight } from "@/hooks/use-cursor-spotlight";
+import { SURFACE_DARK, SURFACE_LIGHT } from "@/lib/surface-styles";
 
 /** Single skill chip with hover/focus-visible border reveal and subtle scale. */
 const SkillChip: React.FC<{
@@ -18,10 +19,8 @@ const SkillChip: React.FC<{
     <div
       onMouseMove={handleMouseMove}
       className={[
-        "hover-surface card-spotlight flex items-center gap-3 px-4 py-3 rounded-xl border",
-        isDarkTheme
-          ? "bg-white/[0.03] border-transparent hover:bg-white/[0.05]"
-          : "bg-white/80 border-transparent hover:shadow-md",
+        "hover-surface card-spotlight flex items-center gap-3 px-4 py-3 rounded-xl",
+        isDarkTheme ? SURFACE_DARK : SURFACE_LIGHT,
       ].join(" ")}
     >
       <img
