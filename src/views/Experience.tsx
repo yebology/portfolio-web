@@ -8,6 +8,7 @@ import { useTheme } from "@/context/ThemeContext";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { useCursorSpotlight } from "@/hooks/use-cursor-spotlight";
 import { SURFACE_DARK, SURFACE_LIGHT } from "@/lib/surface-styles";
+import { formatTenure } from "@/utils/period";
 import { motion } from "framer-motion";
 import { Building2, ExternalLink, MapPin } from "lucide-react";
 
@@ -162,6 +163,7 @@ const CompanyGroup: React.FC<{
 }> = ({ group, index }) => {
   const { isDarkTheme } = useTheme();
   const { handleMouseMove } = useCursorSpotlight();
+  const tenure = formatTenure(group.roles.map((role) => role.period));
 
   return (
     <motion.div
@@ -211,6 +213,12 @@ const CompanyGroup: React.FC<{
           >
             <MapPin size={11} aria-hidden="true" />
             <span>{group.country}</span>
+            {tenure && (
+              <>
+                <span aria-hidden="true">·</span>
+                <span>{tenure}</span>
+              </>
+            )}
           </div>
         </div>
       </div>
