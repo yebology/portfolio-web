@@ -17,7 +17,7 @@ export const resumeData = {
   },
 
   summary:
-    "AI Backend Engineer specializing in Golang, Python, and AWS, building AI-powered internal tools, automated testing pipelines, and scalable backend systems for companies across 4 countries. AWS Certified Developer – Associate (DVA-C02).",
+    "Backend Engineer (FDE) specializing in Golang, Python, and AWS, building AI-powered internal tools, automated testing pipelines, and scalable backend systems for companies across 4 countries. AWS Certified Developer – Associate (DVA-C02).",
 
   experienceGroups: groupAndSortExperience(experienceList),
 

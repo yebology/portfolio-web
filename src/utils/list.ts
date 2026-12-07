@@ -60,18 +60,20 @@ export const experienceList = [
     ],
   },
   {
-    role: "Backend Engineer",
+    role: "Backend Engineer (FDE)",
     type: "Full-Time",
     location: "Remote",
     color: "border-indigo-600",
     company: "axrail.ai",
     country: "Malaysia",
-    period: "Apr 2026 - Present",
+    period: "Apr 2026 - Mar 2027",
     jobdesc: [
-      "Shipped an AI document generation system on AWS infrastructure that replaced manual SOW drafting across 3 divisions, cutting document turnaround from days to minutes.",
-      "Enhanced AP/AR modules for a multi-tenant SaaS finance product, shipping invoice management, 3-way matching, and approval workflow features on AWS infrastructure based.",
-      "Launched a WikiLLM-powered knowledge chatbot on AWS infrastructure-based, cutting new-hire onboarding time by letting them ask questions instead of searching docs.",
-      "Built an AI-driven mobile test automation tool for Android and iOS using Kiro CLI, removing the need for manual test scripts on every QA session.",
+      "Shipped Account Payable modules on KIP.ai, a multi-tenant AWS finance product, including dynamic and flexible document matching.",
+      "Delivered 2 Account Payable PoCs and 1 production client, running sales demos and client sessions to gather requirements and feedback.",
+      "Sped up AI-powered document matching by 79–84% (220s to under 47s), cutting redundant AI scoring cycles by 43% with zero model throttling in tests.",
+      "Fixed bulk-upload bottlenecks, cutting a 253-row CSV from 39 to 1.6 minutes (96%) and 244 PDFs from 20+ to 6 minutes (70%).",
+      "Launched a WikiLLM-powered knowledge chatbot on AWS, cutting new-hire onboarding time by letting them ask questions instead of searching docs.",
+      "Built an AI-driven mobile test automation tool for Android and iOS using Kiro CLI, running tests in parallel across multiple emulators and removing the need for manual test scripts on every QA session.",
     ],
     skills: [
       "Python",
@@ -90,11 +92,26 @@ export const experienceList = [
     color: "border-green-600",
     company: "Vallidge Consulting",
     country: "Singapore",
-    period: "Mar 2026 - Present",
+    period: "Mar 2026 - Sept 2026",
     jobdesc: [
-      "Shipped 5 trading bots (candlestick, combined signals, Bollinger Bands (long & short), support/resistance) with REST control APIs, letting the team start, stop, and monitor strategies programmatically instead of manual execution.",
+      "Shipped 6 trading bots with REST control APIs, so the team starts, stops, and monitors strategies without manual execution.",
     ],
-    skills: ["FastAPI", "Django", "MariaDB", "React"],
+    skills: ["FastAPI", "Django", "MariaDB", "React", "Docker"],
+  },
+  {
+    role: "Web3 Engineer",
+    type: "Internship",
+    location: "Remote",
+    color: "border-green-600",
+    company: "Vallidge Consulting",
+    country: "Singapore",
+    period: "Sept 2026 - Feb 2027",
+    jobdesc: [
+      "Launched a Web3 wallet on Arc mainnet with token bridging across 6 networks and cash-out through 3 exchanges.",
+      "Handled production deployment setup and integrated GitHub Actions CI/CD to automate releases.",
+    ],
+    // TODO(owner): add the rest of the tech used for this role (wallet libraries, etc.).
+    skills: ["TypeScript", "React", "Docker", "GitHub Actions", "CI/CD"],
   },
   {
     role: "Software Engineer",
@@ -521,14 +538,9 @@ export const skillsList = [
     category: "AI/ML",
     items: [
       {
-        name: "scikit-learn",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg",
-      },
-      {
         name: "LLM Integration",
-        logo: "https://api.iconify.design/carbon:machine-learning.svg?color=%23a78bfa",
-        logoLight:
-          "https://api.iconify.design/carbon:machine-learning.svg?color=%237c3aed",
+        logo: "/llm-integration.svg",
+        logoLight: "/llm-integration-light.svg",
       },
       { name: "WikiLLM Method", logo: "/wikillm.svg" },
     ],
@@ -538,7 +550,8 @@ export const skillsList = [
     items: [
       {
         name: "AWS",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+        logo: "/aws.svg",
+        logoLight: "/aws-light.svg",
       },
       {
         name: "Docker",
